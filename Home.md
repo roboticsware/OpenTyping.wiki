@@ -17,7 +17,7 @@ Click the right side of the mouse on _Solution panel->Properties->Signing_. Then
 
 
 ***
-> # Qanday build ni boshlash
+> # "Build"ni qanday boshlash
 
 ### 1. git clone orqali manba kodlarni yuklab olish 
 * `git clone https://github.com/roboticsware/OpenTyping`
